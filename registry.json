@@ -1,0 +1,224 @@
+{
+  "_note": "Generated from shared/exams.json by tools/generate-exams.mjs. Do not edit: run `npm run exams:generate`.",
+  "format": 1,
+  "exams": [
+    {
+      "id": "me",
+      "name": "Mechanical Engineering Board Exam",
+      "shortName": "ME",
+      "shelves": [
+        {
+          "key": "formulas",
+          "label": "Formulas",
+          "sets": [
+            "md_formulas",
+            "pipe_formulas",
+            "math_formulas",
+            "es_formulas",
+            "conversions_and_constants"
+          ],
+          "appOrder": [
+            "pipe_formulas",
+            "md_formulas",
+            "math_formulas",
+            "es_formulas",
+            "conversions_and_constants"
+          ]
+        },
+        {
+          "key": "terms",
+          "label": "Terms & Concepts",
+          "sets": [
+            "md_terms",
+            "pipe_terms",
+            "math_terms",
+            "me_laws",
+            "es_terms",
+            "standards"
+          ],
+          "appOrder": [
+            "pipe_terms",
+            "md_terms",
+            "math_terms",
+            "es_terms",
+            "me_laws",
+            "standards"
+          ]
+        },
+        {
+          "key": "solving",
+          "label": "Problem Solving",
+          "sets": [
+            "pipe_problems",
+            "math_problems",
+            "md_problems",
+            "es_problems"
+          ],
+          "appOrder": [
+            "pipe_problems",
+            "md_problems",
+            "math_problems",
+            "es_problems"
+          ]
+        },
+        {
+          "key": "additional",
+          "label": "Additional Resources",
+          "sets": [
+            "ibong_tiririt",
+            "pipe_fundamentals"
+          ]
+        }
+      ],
+      "areas": [
+        {
+          "key": "math",
+          "label": "Math & Eng. Science",
+          "sets": [
+            "math_formulas",
+            "math_terms",
+            "math_problems",
+            "es_problems",
+            "es_formulas",
+            "es_terms"
+          ]
+        },
+        {
+          "key": "pipe",
+          "label": "Power Plant (PIPE)",
+          "sets": [
+            "pipe_formulas",
+            "pipe_terms",
+            "pipe_problems",
+            "pipe_fundamentals"
+          ]
+        },
+        {
+          "key": "md",
+          "label": "Machine Design",
+          "sets": [
+            "md_formulas",
+            "md_terms",
+            "md_problems"
+          ]
+        },
+        {
+          "key": "general",
+          "label": "Laws, Codes & General",
+          "sets": [
+            "me_laws",
+            "standards",
+            "conversions_and_constants",
+            "ibong_tiririt"
+          ]
+        }
+      ],
+      "modes": [
+        "flashcard",
+        "quiz",
+        "slideshow",
+        "spaced-repetition"
+      ],
+      "labels": {
+        "solution": "Solution",
+        "explanation": "Explanation"
+      },
+      "startHere": [
+        "pipe_terms",
+        "md_terms"
+      ]
+    }
+  ],
+  "sets": {
+    "md_formulas": {
+      "webId": "a1b2c3",
+      "title": "Machine Design Formulas",
+      "description": "Materials and Shop Practice"
+    },
+    "pipe_formulas": {
+      "webId": "o5l6h6",
+      "title": "PIPE Formulas",
+      "description": "Power Plant and Industrial Engineering"
+    },
+    "math_formulas": {
+      "webId": "v9k3j7",
+      "title": "Math Formulas",
+      "description": "Mathematics"
+    },
+    "es_formulas": {
+      "webId": "p4j3m2",
+      "title": "Eng. Science Formulas",
+      "appTitle": "ES Formulas",
+      "description": "Engineering Sciences"
+    },
+    "conversions_and_constants": {
+      "webId": "z3k7js",
+      "title": "Conversions and Constants",
+      "appTitle": "Conversions & Constants",
+      "description": "Units, constants, conversions"
+    },
+    "md_terms": {
+      "webId": "f3k5j2",
+      "title": "Machine Design Terms",
+      "description": "Materials and Shop Practice"
+    },
+    "pipe_terms": {
+      "webId": "q6v4n8",
+      "title": "PIPE Terms",
+      "description": "Power Plant and Industrial Engineering"
+    },
+    "math_terms": {
+      "webId": "t9m2x5",
+      "title": "Math Terms",
+      "description": "Mathematics"
+    },
+    "me_laws": {
+      "webId": "g6d8m1",
+      "title": "ME Laws and Practice",
+      "appTitle": "ME Laws",
+      "description": "Professional practice and regulation"
+    },
+    "es_terms": {
+      "webId": "h5l2f7",
+      "title": "Eng. Science Terms",
+      "appTitle": "ES Terms",
+      "description": "Engineering Sciences"
+    },
+    "standards": {
+      "webId": "p2x4n9",
+      "title": "Codes and Standards",
+      "appTitle": "Standards",
+      "description": "Codes, standards, and references"
+    },
+    "pipe_problems": {
+      "webId": "l3f04k",
+      "title": "PIPE Problems",
+      "description": "Worked solutions included"
+    },
+    "math_problems": {
+      "webId": "j3n2k6",
+      "title": "Math Problems",
+      "description": "Worked solutions included"
+    },
+    "md_problems": {
+      "webId": "k3h7n5",
+      "title": "Machine Design Problems",
+      "description": "Worked solutions included"
+    },
+    "es_problems": {
+      "webId": "e7s2p4",
+      "title": "ES Problems",
+      "description": "Worked solutions included"
+    },
+    "ibong_tiririt": {
+      "webId": "d7s3k1",
+      "title": "Ibong Tiririt",
+      "description": "Tricky and commonly missed items"
+    },
+    "pipe_fundamentals": {
+      "webId": "f8p2u5",
+      "title": "PIPE Fundamentals",
+      "description": "The ideas behind every PIPE formula, explained"
+    }
+  }
+}
