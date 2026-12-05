@@ -1,19 +1,19 @@
 {
   "datasets": {
     "pipe_formulas": {
-      "v": 4,
+      "v": 5,
       "count": 462
     },
     "md_formulas": {
-      "v": 3,
+      "v": 4,
       "count": 486
     },
     "math_formulas": {
-      "v": 7,
+      "v": 8,
       "count": 436
     },
     "es_formulas": {
-      "v": 5,
+      "v": 6,
       "count": 276
     },
     "conversions_and_constants": {
@@ -45,7 +45,7 @@
       "count": 329
     },
     "pipe_problems": {
-      "v": 3,
+      "v": 4,
       "count": 736
     },
     "md_problems": {
